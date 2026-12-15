@@ -1,5 +1,5 @@
 {
-  "last_update": "1405/09/23 20:20",
+  "last_update": "1405/09/24 16:33",
   "services": [
     {
       "name": "سرویس مرکزی",
@@ -13,7 +13,7 @@
       "name": "سرویس سلطان",
       "status": "active",
       "renewal_date": "1404/12/21",
-      "days_remaining": -277,
+      "days_remaining": -278,
       "message": "تبریک! سرویس شما با موفقیت در حال فعالیت است.",
       "url": "https://hitmeintheeyes.judiopu.workers.dev/login"
     },
@@ -21,44 +21,20 @@
       "name": "سرویس سینا",
       "status": "active",
       "renewal_date": "1404/12/22",
-      "days_remaining": -276,
+      "days_remaining": -277,
       "message": "تبریک! سرویس شما با موفقیت در حال فعالیت است.",
       "url": "https://sinafam.halimash.workers.dev/login"
     },
     {
       "name": "سرویس امید",
-      "status": "active",
+      "status": "inactive",
       "renewal_date": "1404/12/22",
-      "days_remaining": -276,
-      "message": "تبریک! سرویس شما با موفقیت در حال فعالیت است.",
+      "days_remaining": -277,
+      "message": "سرویس غیرفعال است. لطفاً به پشتیبانی مراجعه کنید.",
       "url": "https://omid.mastmusir.workers.dev/login"
     }
   ],
   "history": [
-    {
-      "timestamp": "2026-08-11T13:57:44.446610+03:30",
-      "time_label": "13:57",
-      "service_name": "سرویس مرکزی",
-      "status": "active"
-    },
-    {
-      "timestamp": "2026-08-11T13:57:44.446610+03:30",
-      "time_label": "13:57",
-      "service_name": "سرویس سلطان",
-      "status": "active"
-    },
-    {
-      "timestamp": "2026-08-11T13:57:44.446610+03:30",
-      "time_label": "13:57",
-      "service_name": "سرویس سینا",
-      "status": "active"
-    },
-    {
-      "timestamp": "2026-08-11T13:57:44.446610+03:30",
-      "time_label": "13:57",
-      "service_name": "سرویس امید",
-      "status": "active"
-    },
     {
       "timestamp": "2026-08-11T14:46:27.494173+03:30",
       "time_label": "14:46",
@@ -27034,6 +27010,30 @@
       "time_label": "20:20",
       "service_name": "سرویس امید",
       "status": "active"
+    },
+    {
+      "timestamp": "2026-12-15T16:33:15.172366+03:30",
+      "time_label": "16:33",
+      "service_name": "سرویس مرکزی",
+      "status": "active"
+    },
+    {
+      "timestamp": "2026-12-15T16:33:15.172366+03:30",
+      "time_label": "16:33",
+      "service_name": "سرویس سلطان",
+      "status": "active"
+    },
+    {
+      "timestamp": "2026-12-15T16:33:15.172366+03:30",
+      "time_label": "16:33",
+      "service_name": "سرویس سینا",
+      "status": "active"
+    },
+    {
+      "timestamp": "2026-12-15T16:33:15.172366+03:30",
+      "time_label": "16:33",
+      "service_name": "سرویس امید",
+      "status": "inactive"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_update": "1405/10/11 21:45",
+  "last_update": "1405/10/12 03:15",
   "services": [
     {
       "name": "سرویس مرکزی",
@@ -36,30 +36,6 @@
   ],
   "history": [
     {
-      "timestamp": "2026-08-14T20:42:32.351641+03:30",
-      "time_label": "20:42",
-      "service_name": "سرویس مرکزی",
-      "status": "active"
-    },
-    {
-      "timestamp": "2026-08-14T20:42:32.351641+03:30",
-      "time_label": "20:42",
-      "service_name": "سرویس سلطان",
-      "status": "active"
-    },
-    {
-      "timestamp": "2026-08-14T20:42:32.351641+03:30",
-      "time_label": "20:42",
-      "service_name": "سرویس سینا",
-      "status": "active"
-    },
-    {
-      "timestamp": "2026-08-14T20:42:32.351641+03:30",
-      "time_label": "20:42",
-      "service_name": "سرویس امید",
-      "status": "active"
-    },
-    {
       "timestamp": "2026-08-14T21:37:32.622136+03:30",
       "time_label": "21:37",
       "service_name": "سرویس مرکزی",
@@ -27032,6 +27008,30 @@
     {
       "timestamp": "2027-01-01T21:45:40.405953+03:30",
       "time_label": "21:45",
+      "service_name": "سرویس امید",
+      "status": "inactive"
+    },
+    {
+      "timestamp": "2027-01-02T03:15:52.351694+03:30",
+      "time_label": "03:15",
+      "service_name": "سرویس مرکزی",
+      "status": "active"
+    },
+    {
+      "timestamp": "2027-01-02T03:15:52.351694+03:30",
+      "time_label": "03:15",
+      "service_name": "سرویس سلطان",
+      "status": "active"
+    },
+    {
+      "timestamp": "2027-01-02T03:15:52.351694+03:30",
+      "time_label": "03:15",
+      "service_name": "سرویس سینا",
+      "status": "active"
+    },
+    {
+      "timestamp": "2027-01-02T03:15:52.351694+03:30",
+      "time_label": "03:15",
       "service_name": "سرویس امید",
       "status": "inactive"
     }
